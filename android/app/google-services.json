@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862967309928",
+    "project_id": "chatui-d41c0",
+    "storage_bucket": "chatui-d41c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862967309928:android:92b59d80183ef902c93ddd",
+        "android_client_info": {
+          "package_name": "com.example.chat_ui_lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHbUgXRdAkmNpQrqMhHYFOYdhly2536JM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
